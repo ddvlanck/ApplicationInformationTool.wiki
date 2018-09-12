@@ -1,4 +1,8 @@
-TO DO: localhost aanpassen
+TO DO: 
+* localhost aanpassen
+* args aanpassen
+* controle userdomain en mac adres
+
 
 # Application Information Tool
 De application tool (ApplicationInformationTool project) wordt verondersteld opgestart te worden door de update tool. De jar verwacht één argument, een filename van de file die application data (in JSON) bevat.
@@ -15,3 +19,6 @@ De REST API is een Maven project. Dit project communiceert met de Azure Data Lak
 Indien toegelaten wordt de POST op de /data URL verwerkt door de sendData methode. In deze methode wordt in het data lake een directory structuur opgezet van de vorm /domain/mac/user waarin een file met de informatie opgeslagen wordt. De naam van de file is de timestamp op het moment van wegschrijven. 
 
 Indien niet toegelaten wordt een log-file aangevuld met een lijn informatie over deze unauthorized computer.
+
+### Opmerking
+Voeg uw eigen domain en MAC-adres toe aan de database met de kolom "allow" op 1.
