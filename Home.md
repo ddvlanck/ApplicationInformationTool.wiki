@@ -2,6 +2,7 @@ TO DO:
 * localhost aanpassen
 * args aanpassen
 * controle userdomain en mac adres
+* Wiki update tool
 
 
 # Application Information Tool
@@ -22,3 +23,5 @@ Indien niet toegelaten wordt een log-file aangevuld met een lijn informatie over
 
 ### Opmerking
 Voeg uw eigen domain en MAC-adres toe aan de database met de kolom "allow" op 1.
+
+# Software Update Tool
