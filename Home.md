@@ -1,8 +1,4 @@
-Welcome to the ApplicationInformationTool wiki!
-
 TO DO: localhost aanpassen
-
-[Application Information Tool Doc](https://docs.google.com/document/d/1Q4zvN9TBQR6GTZB121W8aNVxxERP1VBmsxVETGE1-jM/edit?usp=sharing)
 
 # Application Information Tool
 De application tool (ApplicationInformationTool project) wordt verondersteld opgestart te worden door de update tool. De jar verwacht één argument, een filename van de file die application data (in JSON) bevat.
