@@ -1,10 +1,3 @@
-TO DO: 
-* localhost aanpassen
-* args aanpassen
-* controle userdomain en mac adres
-* Wiki update tool
-
-
 # Application Information Tool
 De application tool (ApplicationInformationTool project) wordt verondersteld opgestart te worden door de update tool. De jar verwacht één argument, een filename van de file die application data (in JSON) bevat.
 
@@ -25,3 +18,4 @@ Indien niet toegelaten wordt een log-file aangevuld met een lijn informatie over
 Voeg uw eigen domain en MAC-adres toe aan de database met de kolom "allow" op 1.
 
 # Software Update Tool
+De Software Update Tool verwacht een filename als argument. Die file bevat de application information. Deze tool is bedoeld om samen op te starten met de verkochte applicatie. De update tool download indien nodig een nieuwe versie van de application information tool en creëert de nodige filestructuur. Als alles geconfigureerd werd, wordt de application information tool .jar uitgevoerd.
